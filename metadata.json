@@ -1,0 +1,5 @@
+{
+  "name": "JokaBot AI",
+  "description": "Un générateur automatique de blagues illustrées par IA qui cherche les meilleures blagues du web.",
+  "requestFramePermissions": []
+}
